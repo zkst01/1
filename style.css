@@ -1,0 +1,21 @@
+*{margin:0;padding:0;box-sizing:border-box;}
+html,body{width:100%;height:100%;background:#0D0508;overflow:hidden;font-family:'Georgia','Times New Roman',serif;}
+#s{position:relative;width:100%;height:100vh;display:flex;align-items:center;justify-content:center;}
+#bg{position:absolute;inset:0;width:100%;height:100%;}
+.box{position:relative;z-index:10;text-align:center;display:flex;flex-direction:column;align-items:center;gap:16px;}
+#lo{width:108px;height:108px;opacity:0;animation:cIn 1.5s cubic-bezier(.22,1,.36,1) forwards .9s;filter:drop-shadow(0 0 20px rgba(255,210,80,.8)) drop-shadow(0 0 50px rgba(255,150,0,.3));}
+@keyframes cIn{from{opacity:0;transform:scale(.15) translateY(-25px)}to{opacity:1;transform:none}}
+.sch{color:#D4A017;font-size:12px;letter-spacing:5px;text-transform:uppercase;opacity:0;animation:rg 1.5s ease forwards 2.8s;text-shadow:0 0 12px rgba(212,160,23,.5);}
+.sep{display:flex;align-items:center;gap:10px;opacity:0;animation:fi 1s ease forwards 3.5s;}
+.sl{width:55px;height:1px;background:linear-gradient(to right,transparent,#D4A017);}
+.slr{background:linear-gradient(to left,transparent,#D4A017);}
+.sd{width:6px;height:6px;background:#D4A017;transform:rotate(45deg);box-shadow:0 0 6px rgba(212,160,23,.7);}
+.phr{color:#FFF8EC;font-size:27px;font-style:italic;max-width:510px;line-height:1.4;opacity:0;animation:rg 1.8s ease forwards 4.1s;text-shadow:0 0 28px rgba(212,160,23,.35);}
+.db{display:flex;align-items:center;gap:24px;opacity:0;animation:rg 1.5s ease forwards 7s;}
+.dn{font-size:78px;font-weight:900;color:#D4A017;line-height:1;text-shadow:0 0 22px rgba(212,160,23,.8),0 0 55px rgba(255,180,0,.25);}
+.dj{font-size:24px;letter-spacing:5px;color:#C0874A;text-transform:uppercase;text-shadow:0 0 10px rgba(192,135,74,.5);}
+.vb{width:1px;height:62px;background:linear-gradient(to bottom,transparent,#D4A017,transparent);}
+.sb{color:#C0874A;font-size:11px;letter-spacing:3px;text-transform:uppercase;max-width:155px;line-height:1.9;text-align:left;}
+.tg{color:rgba(212,160,23,.6);font-size:9px;letter-spacing:7px;text-transform:uppercase;opacity:0;animation:fi 2s ease forwards 9.5s;}
+@keyframes rg{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes fi{from{opacity:0}to{opacity:1}}
